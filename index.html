@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>모티 공식 사이트 · 내용 틀</title>
 <style>
-  body{margin:0;background:#fff;color:#222;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;line-height:1.65}
+  body{margin:0;line-height:1.65}
   main{max-width:760px;margin:0 auto;padding:40px 20px 80px}
   .note{font-size:13px;color:#777;border:1px dashed #ccc;padding:10px 14px;border-radius:8px;margin-bottom:32px}
   h1{font-size:26px;margin:0 0 6px}
@@ -37,13 +37,60 @@
   .store{display:inline-flex}
   .store img{height:40px;width:auto;display:block}
   @media (max-width:480px){.topbar-in{padding:12px 16px}.logo img{height:32px}.store img{height:34px}}
+
+  @font-face{font-family:Pretendard;src:url(fonts/Pretendard-Regular.woff) format('woff');font-weight:400}
+  @font-face{font-family:Pretendard;src:url(fonts/Pretendard-SemiBold.woff) format('woff');font-weight:600}
+  @font-face{font-family:Pretendard;src:url(fonts/Pretendard-Bold.woff) format('woff');font-weight:700}
+  body{background:#0b0b16;color:#e9e7e2;font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif}
+  .space{position:fixed;inset:0;z-index:-2;pointer-events:none;
+    background:
+      radial-gradient(ellipse 70% 45% at 18% 12%, rgba(78,70,150,.28), transparent 65%),
+      radial-gradient(ellipse 60% 40% at 88% 38%, rgba(150,80,120,.16), transparent 65%),
+      radial-gradient(ellipse 80% 50% at 50% 95%, rgba(50,70,140,.20), transparent 70%),
+      linear-gradient(180deg,#0a0a14 0%,#0e0d1c 50%,#0a0a14 100%)}
+  .space::after{content:"";position:absolute;inset:0;opacity:.55;
+    background-image:
+      radial-gradient(1.2px 1.2px at 12% 22%, #fff, transparent 60%),
+      radial-gradient(1px 1px at 78% 14%, #fff, transparent 60%),
+      radial-gradient(1.4px 1.4px at 62% 58%, #fff, transparent 60%),
+      radial-gradient(1px 1px at 28% 76%, #fff, transparent 60%),
+      radial-gradient(1.2px 1.2px at 90% 84%, #fff, transparent 60%),
+      radial-gradient(1px 1px at 44% 8%, #fff, transparent 60%)}
+  .hero{position:relative;min-height:88vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:140px 20px 80px;overflow:hidden}
+  .hero h1{margin:0;font-size:clamp(44px,8vw,104px);line-height:1.18;font-weight:700;letter-spacing:-.03em;color:#f6f3ec;position:relative;z-index:2}
+  .ch{position:absolute;z-index:1;pointer-events:none;height:auto}
+  .hero-store{margin-top:36px;position:relative;z-index:2}
+  .hero-store img{height:52px}
+  .note{color:#9a98a6;border-color:#3a3850}
+  .sub,.small{color:#bdbac8}
+  .label{color:#8f8ca0}
+  section{border-top-color:#26243a}
+  .chat{border-left-color:#3a3850}
+  .btn{border-color:#cfcbd8;color:#f0eee8}
+  footer{border-top-color:#26243a;color:#8f8ca0}
+  .page-ch{position:absolute}
+  @media (max-width:900px){.page-ch{display:none}}
 </style>
 </head>
 <body>
 <header class="topbar"><div class="topbar-in"><a class="logo" href="#"><img src="assets/moti-wordmark-cream.png" alt="moti"></a>
     <a class="store" href="#" aria-label="App Store에서 다운로드 하기"><img src="assets/badge-appstore-ko.svg" alt="App Store에서 다운로드 하기"></a></div></header>
+<div class="space"></div>
+<section class="hero">
+  <img class="ch" src="assets/moti-orange.png" alt="" style="width:clamp(150px,20vw,280px);left:6%;top:22%;transform:rotate(-8deg)">
+  <img class="ch" src="assets/moti-blue.png" alt="" style="width:clamp(110px,14vw,200px);right:7%;top:16%;transform:rotate(10deg)">
+  <img class="ch" src="assets/moti-red.png" alt="" style="width:clamp(90px,11vw,160px);right:14%;bottom:12%;transform:rotate(-6deg)">
+  <img class="ch" src="assets/moti-mist.png" alt="" style="width:clamp(120px,16vw,240px);left:10%;bottom:18%;opacity:.9">
+  <div>
+    <h1>말만하세요.<br>기록은 모티가.</h1>
+    <div class="hero-store"><img src="assets/badge-appstore-ko.svg" alt="App Store에서 다운로드 하기"></div>
+  </div>
+</section>
+<img class="ch page-ch" src="assets/moti-blue.png" alt="" style="width:120px;right:4%;top:125vh;transform:rotate(12deg)">
+<img class="ch page-ch" src="assets/moti-orange.png" alt="" style="width:150px;left:3%;top:190vh;transform:rotate(-10deg)">
+<img class="ch page-ch" src="assets/moti-red.png" alt="" style="width:100px;right:6%;top:260vh;transform:rotate(8deg)">
+<img class="ch page-ch" src="assets/moti-mist.png" alt="" style="width:170px;left:5%;top:320vh;opacity:.85">
 <main>
-  <div class="note">디자인 없이 내용만 정리한 틀이에요. 고치고 싶은 문구를 채팅으로 말씀해 주시면 이 페이지에 바로 반영할게요.</div>
   <h1>모티 공식 사이트 내용 틀</h1>
   <p class="sub">모티의 가장 큰 차별점: 말만 하면 기록이 되고, 그 기록을 기억하는 친구가 옆에 있어요.</p>
 
